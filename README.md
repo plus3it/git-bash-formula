@@ -10,7 +10,7 @@ This formula is able to install the Git BASH utility on Windows Server[^1] opera
 * Sites whose installation-targets won't be able to reach the Git BASH product's "Releases" page will need to self-host copies of the desired content.
 * Sites that wish to use a specific version of the Git BASH will need to target that content
 
-Targeting specific versions of the Git BASH or local copies of the install-archives can be directed to do so by adding appropriate content to the formula's associated Pillar-data (see this projct's [pillar.example](pillar.example) file for guidance).
+Targeting specific versions of the Git BASH or local copies of the install-archives can be directed to do so by adding appropriate content to the formula's associated Pillar-data (see this project's [pillar.example](pillar.example) file for guidance).
 
 
 ## Available states
@@ -28,7 +28,7 @@ Executes the `package` and `config` states to install and configure the Git BASH
 
 ### git-bash.clean
 
-Executes the `package` and `config` states' `clean` actions to fully uninstall the Git BASH and remove previously-installed browser policy-configs (and, on Windows, associated registry entries)
+Executes the `package` and `config` states' `clean` actions to fully uninstall the Git BASH and remove the corporate shell profile, the system gitconfig file, the Desktop and Start Menu shortcuts, and the cached installer.
 
 ### git-bash.package
 
@@ -44,10 +44,6 @@ Executes _just_ the `config` state to install/configure the Git BASH client-conf
 
 ### git-bash.config.clean
 
-Executes _just_ the `config` state to uninstall the Git BASH client-configuration (etc.) files and, on Windows, remove any registry-keys set by prior install-runs of the formula.
-
-## Compatibility Notes:
-
-
+Executes _just_ the `config.clean` state to remove the corporate shell profile, the system gitconfig file, and the Desktop and Start Menu shortcuts.
 
 [^1]: As of this README's writing, this functionality has only been tested on Windows Server 2022
