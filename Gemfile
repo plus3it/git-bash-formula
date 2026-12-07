@@ -12,7 +12,6 @@ source ENV.fetch('PROXY_RUBYGEMSORG', 'https://rubygems.org')
 gem 'inspec', git: 'https://gitlab.com/saltstack-formulas/infrastructure/inspec', branch: 'ssf'
 # rubocop:enable Layout/LineLength
 
-
 gem 'kitchen-inspec', '3.1.0'
 gem 'kitchen-salt', '0.7.2'
 
