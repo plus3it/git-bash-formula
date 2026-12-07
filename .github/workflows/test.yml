@@ -17,7 +17,7 @@ jobs:
         salt_state:
           - git-bash
         salt_pillar_root:
-          - ./tests/pillar/test-git-bash
+          - ./tests/pillar/git-bash
     with:
       salt-os-version: ${{ matrix.os_version }}
       salt-state: ${{ matrix.salt_state }}
