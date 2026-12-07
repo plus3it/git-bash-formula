@@ -20,3 +20,6 @@ __pycache__
 
 #macOS local dir meta file
 .DS_Store
+
+# test-kitchen
+.kitchen/
